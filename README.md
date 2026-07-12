@@ -1,7 +1,8 @@
+## FLIGHT API USING AIRFLOW SNOWFLAKE Sample Project
+
+![image1](https://github.com/joseph0327/FLIGHT_API_AIRFLOW_SNOWFLAKE/blob/a4f30d5eb90c87be10423114aa9e7f00a32bb054/snowflakeimage.png)
+
 ## Data Pipeline Workflow
-
-![](https://github.com/joseph0327/FLIGHT_API_AIRFLOW_SNOWFLAKE/blob/484022bcc8c59e147726c87aba901ca6011ae14b/requirements.txt)
-
 The pipeline follows a **Medallion Architecture (Bronze → Silver → Gold)** combined with an **ETL (Extract, Transform, Load)** approach.
 
 The workflow is orchestrated using **Apache Airflow**, where each stage is executed as a separate task and data paths are passed between tasks using Airflow XCom.
@@ -159,7 +160,7 @@ FLIGHT_KPIS
 The `MERGE` operation provides idempotent loading by preventing duplicate KPI records for the same execution window and country.
 
 ---
-
+![image1](https://github.com/joseph0327/FLIGHT_API_AIRFLOW_SNOWFLAKE/blob/a4f30d5eb90c87be10423114aa9e7f00a32bb054/vscodeimage.png)
 ## Airflow Task Dependency
 
 The Airflow DAG executes tasks in the following order:
@@ -188,5 +189,6 @@ silver_file
       v
 gold_file
 ```
+![image1](https://github.com/joseph0327/FLIGHT_API_AIRFLOW_SNOWFLAKE/blob/a4f30d5eb90c87be10423114aa9e7f00a32bb054/airflowimage.png)
 
 This design provides a reliable, modular, and scalable flight data pipeline.
