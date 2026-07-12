@@ -1,6 +1,6 @@
 ## Data Pipeline Workflow
 
-![]([images/airflow_pipeline.png](https://github.com/joseph0327/FLIGHT_API_AIRFLOW_SNOWFLAKE/blob/484022bcc8c59e147726c87aba901ca6011ae14b/requirements.txt))
+![](https://github.com/joseph0327/FLIGHT_API_AIRFLOW_SNOWFLAKE/blob/484022bcc8c59e147726c87aba901ca6011ae14b/requirements.txt)
 
 The pipeline follows a **Medallion Architecture (Bronze → Silver → Gold)** combined with an **ETL (Extract, Transform, Load)** approach.
 
