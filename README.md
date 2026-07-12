@@ -1,4 +1,4 @@
-## FLIGHT API USING AIRFLOW SNOWFLAKE Sample Project
+## FLIGHT API USING AIRFLOW SNOWFLAKE DATA ENGINEERING Sample Project
 
 ![image1](https://github.com/joseph0327/FLIGHT_API_AIRFLOW_SNOWFLAKE/blob/a4f30d5eb90c87be10423114aa9e7f00a32bb054/snowflakeimage.png)
 
