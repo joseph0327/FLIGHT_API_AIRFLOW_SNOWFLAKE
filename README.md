@@ -1,5 +1,7 @@
 ## Data Pipeline Workflow
 
+![Flight Data Pipeline Architecture](images/airflow_pipeline.png)
+
 The pipeline follows a **Medallion Architecture (Bronze → Silver → Gold)** combined with an **ETL (Extract, Transform, Load)** approach.
 
 The workflow is orchestrated using **Apache Airflow**, where each stage is executed as a separate task and data paths are passed between tasks using Airflow XCom.
